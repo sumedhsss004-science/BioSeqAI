@@ -1,0 +1,5 @@
+biopython
+customtkinter
+pandas
+scikit-learn
+matplotlib
